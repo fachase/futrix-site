@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b18">
+<meta name="description" content="FUTRIX — Create once. Schedule everywhere. Publish automatically.">
+<title>FUTRIX — Create Once. Publish Everywhere.</title>
+<style>
+:root{--bg:#080b18;--panel:#11172a;--panel2:#151d35;--line:#273252;--text:#f4f6ff;--muted:#9ca8c8;--blue:#4c8dff;--purple:#9b6cff;--gold:#e9c77b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b2050 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080b18eF;backdrop-filter:blur(14px);border-bottom:1px solid #202945}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-size:25px;font-weight:900;letter-spacing:2px}.brand span{color:var(--blue)}nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:12px 19px;background:linear-gradient(110deg,var(--blue),var(--purple));color:white;font-weight:750;cursor:pointer;box-shadow:0 8px 30px #4c8dff30}.btn.secondary{background:#1a2340;border:1px solid var(--line);box-shadow:none}.hero{padding:86px 0 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eyebrow{display:inline-block;border:1px solid #34446e;background:#111a34;border-radius:999px;padding:7px 12px;color:#b8ccff;font-size:12px;font-weight:700;letter-spacing:1px}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-2.5px;margin:20px 0}h1 em{font-style:normal;background:linear-gradient(90deg,#70aaff,#b18aff);background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 18px}.tiny{font-size:12px;color:#8491b3}
+.mock{background:linear-gradient(145deg,#17213d,#0d1327);border:1px solid #34436a;border-radius:22px;padding:20px;box-shadow:0 30px 90px #0008;transform:rotate(1deg)}.mocktop{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.dot{width:8px;height:8px;border-radius:50%;background:#56d6a2;display:inline-block;margin-right:6px}.mocktitle{font-weight:800}.pill{font-size:11px;color:#a9c4ff;background:#1b2b50;padding:6px 10px;border-radius:30px}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#0c142a;border:1px solid #263457;border-radius:13px;padding:13px}.stat b{display:block;font-size:21px}.stat small{color:var(--muted);font-size:11px}.post{margin-top:12px;padding:14px;background:#0c142a;border:1px solid #263457;border-radius:13px}.postrow{display:flex;justify-content:space-between;gap:8px;font-size:13px}.post p{font-size:12px;color:#aab5d1;margin:8px 0}.platforms{display:flex;gap:8px;flex-wrap:wrap}.platforms span{font-size:11px;border:1px solid #35446a;border-radius:8px;padding:4px 8px;color:#c5d0ee}
+section{padding:65px 0}.sectionhead{text-align:center;max-width:680px;margin:0 auto 34px}.sectionhead h2{font-size:34px;margin:0 0 10px}.sectionhead p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#121a30,#0d1325);border:1px solid var(--line);border-radius:18px;padding:23px}.ico{font-size:25px}.card h3{margin:12px 0 7px}.card p{margin:0;color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.stepnum{font-size:12px;color:#91b7ff;font-weight:800;letter-spacing:1px}
+.demo{max-width:720px;margin:auto;background:#10182d;border:1px solid var(--line);border-radius:20px;padding:24px}.demo label{display:block;font-size:13px;color:#c5cde2;margin:12px 0 6px}.demo input,.demo textarea,.demo select{width:100%;padding:12px;border-radius:10px;border:1px solid #354264;background:#090f20;color:white;font:inherit}.demo textarea{min-height:85px;resize:vertical}.demo .btn{margin-top:14px}.notice{color:#a9b5d2;font-size:12px;margin-top:12px}.queue{margin-top:18px}.queueitem{border-top:1px solid #2a3655;padding:12px 0;font-size:13px;color:#d9e1f7}.queueitem small{display:block;color:#92a0c3}
+footer{border-top:1px solid #202945;padding:30px 0;color:#8f9bbb;font-size:13px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:58px 0 45px;gap:32px}.cards,.steps{grid-template-columns:1fr}.mock{transform:none}.sectionhead h2{font-size:29px}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">FUTR<span>IX</span></a><nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#demo">Try demo</a></nav><a class="btn secondary" href="#demo">Get started</a></div></header>
+<main>
+<div class="wrap hero">
+ <div><span class="eyebrow">YOUR CONTENT. YOUR SCHEDULE.</span><h1>Create once.<br><em>Publish everywhere.</em></h1><p class="lead">Plan your social content in one place. Prepare posts, choose platforms and organise your publishing schedule with FUTRIX.</p><div class="actions"><a class="btn" href="#demo">Try the free demo</a><a class="btn secondary" href="#features">Explore features</a></div><div class="tiny">A free starter website concept • No payment required to view</div></div>
+ <div class="mock"><div class="mocktop"><div class="mocktitle">FUTRIX Studio</div><span class="pill"><i class="dot"></i>Workspace preview</span></div><div class="statgrid"><div class="stat"><b>08</b><small>Draft posts</small></div><div class="stat"><b>04</b><small>Platforms</small></div><div class="stat"><b>12</b><small>Queued posts</small></div></div><div class="post"><div class="postrow"><b>Next up</b><span class="pill">Demo schedule</span></div><p>New video campaign — ready for your review.</p><div class="platforms"><span>TikTok</span><span>Instagram</span><span>YouTube</span><span>Facebook</span></div></div><div class="post"><div class="postrow"><b>Content calendar</b><span>Weekly plan</span></div><p>Monday · Wednesday · Friday</p><div style="height:7px;border-radius:8px;background:linear-gradient(90deg,#4c8dff 0 32%,#9b6cff 32% 65%,#273252 65%)"></div></div></div>
+</div>
+<section id="features"><div class="wrap"><div class="sectionhead"><h2>Everything organised in one place</h2><p>FUTRIX is designed to make planning content simpler, whether you're a solo creator or a growing team.</p></div><div class="cards">
+<div class="card"><div class="ico">🗓️</div><h3>Plan ahead</h3><p>Arrange your ideas and choose the dates and times you want each post to go out.</p></div>
+<div class="card"><div class="ico">📱</div><h3>Multiple platforms</h3><p>Plan content for TikTok, Instagram, Facebook, YouTube and X in one workflow.</p></div>
+<div class="card"><div class="ico">📂</div><h3>Content workspace</h3><p>Keep track of drafts, captions and the posts you still need to prepare.</p></div>
+</div></div></section>
+<section id="how"><div class="wrap"><div class="sectionhead"><h2>Simple from start to finish</h2><p>A straightforward workflow for your social media content.</p></div><div class="steps">
+<div class="card"><div class="stepnum">STEP 01</div><h3>Add your content</h3><p>Prepare a video or image and write your caption.</p></div>
+<div class="card"><div class="stepnum">STEP 02</div><h3>Choose your plan</h3><p>Select the platforms and the date and time you want.</p></div>
+<div class="card"><div class="stepnum">STEP 03</div><h3>Review your queue</h3><p>Check your planned posts and keep your content calendar organised.</p></div>
+</div></div></section>
+<section id="demo"><div class="wrap"><div class="sectionhead"><h2>Try the FUTRIX planner demo</h2><p>Add a sample post to see how your planned content could be organised.</p></div>
+<div class="demo"><form id="postForm"><label for="caption">Post caption / description</label><textarea id="caption" required placeholder="Write what your post is about..."></textarea><label for="platform">Platform</label><select id="platform"><option>TikTok</option><option>Instagram</option><option>Facebook</option><option>YouTube</option><option>X</option></select><label for="when">Planned date and time</label><input id="when" type="datetime-local" required><button class="btn" type="submit">Add to demo queue</button></form><div class="notice">Demo only: this saves sample entries in this browser. It does not upload media, connect social accounts, or publish posts automatically.</div><div class="queue" id="queue"><b>Demo queue</b><div id="items" class="queueitem">No posts added yet.</div></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><b class="brand">FUTR<span>IX</span></b><div>Create Once. Schedule Everywhere. Publish Automatically.</div></div><div>© <span id="year"></span> FUTRIX. All rights reserved.<br><span>Website preview — publishing integrations are not connected yet.</span></div></div></footer>
+<script>
+const form=document.getElementById('postForm'), items=document.getElementById('items');
+let posts=[]; try{posts=JSON.parse(localStorage.getItem('futrixDemoPosts')||'[]')}catch(e){}
+function render(){if(!posts.length){items.textContent='No posts added yet.';return}items.innerHTML='';posts.slice().reverse().forEach(p=>{const d=document.createElement('div');d.className='queueitem';const b=document.createElement('b');b.textContent=p.platform+' — '+p.when;const s=document.createElement('small');s.textContent=p.caption;d.append(b,s);items.append(d)})}
+form.addEventListener('submit',e=>{e.preventDefault();const caption=document.getElementById('caption').value.trim(),platform=document.getElementById('platform').value,when=document.getElementById('when').value;if(!caption||!when)return;posts.push({caption,platform,when});try{localStorage.setItem('futrixDemoPosts',JSON.stringify(posts))}catch(e){}form.reset();render()});
+document.getElementById('year').textContent=new Date().getFullYear();render();
+</script>
+</body></html>
